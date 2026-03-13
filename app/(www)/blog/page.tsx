@@ -1,11 +1,11 @@
-import React from 'react'
+import Link from 'next/link'
 
 const page = () => {
     return (
         <div>page
             <ul>
                 <li>
-                    Blog 1
+                    <Link href={"Hello"}>Blog 1 </Link>
                 </li>
             </ul>
 
